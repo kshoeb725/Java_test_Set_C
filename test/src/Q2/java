@@ -1,8 +1,6 @@
-
-Q2 : explain the Java Feature 
-
-
-the feature of java are 
-1)Robust
-2)Platform independent 
-3)
+Features of Java
+1. Simple: Java is easy to learn and understand. Its syntax is similar to C and C++.
+2. Platform Independent: Java programs can run on any operating system like Windows, Linux and Mac.
+3. Object-Oriented: Java uses classes and objects to write programs.
+4. Secure: Java provides security features to protect programs from viruses and unauthorized access.
+5. Robust: Java is reliable because it handles errors and manages m
