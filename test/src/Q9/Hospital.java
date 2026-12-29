@@ -1,23 +1,27 @@
-package Q9;
+class Hospital {
+    public String hospitalName = "City Hospital";
+    private int patientAge = 25;
+    protected String doctorName = "Dr. Khan";
+    String department = "Cardiology";
 
-
-class patient {
-	
-		public int a = 10;
-		private int b = 20;
-		int c  = 60;
-		
-	
+    public void showPatient() {
+        System.out.println("Patient Age: " + patientAge);
+    }
 }
-public class Hospital {
-	public static void main(String[] args) {
-		int a = 10;
-		public int b =20;
-		String name ="Abc";
-		
-		static void  displayInfo() {
-			
-		}
-	}
 
+class Doctor extends Hospital {
+    void display() {
+        System.out.println("Hospital Name: " + hospitalName);
+        System.out.println("Doctor Name: " + doctorName);
+        System.out.println("Department: " + department);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Doctor d = new Doctor();
+
+        d.display();
+        d.showPatient();
+    }
 }
