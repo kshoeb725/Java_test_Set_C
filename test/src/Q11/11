@@ -1,0 +1,3 @@
+Wrapper Classes: Wrapper classes are used to convert primitive data types into objects. For example, int is converted into Integer, and double into Double.
+2. Autoboxing: Autoboxing is the automatic conversion of a primitive data type into its corresponding wrapper class object. For example, converting int into Integer automatically.
+3. Dynamic Method Dispatch: Dynamic method dispatch is a process in which a method call is decided at runtime based on the actual object, not the reference variable. It is used to achieve runtime polymorphism in Java.
