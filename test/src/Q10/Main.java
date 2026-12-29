@@ -1,34 +1,36 @@
 package Q10;
 
-import java.sql.PreparedStatement;
-import java.sql.ResultSet;
-import java.sql.SQLException;
+import java.sql.*;
 
 public class Main {
-	public static void main(String[] args) throws ClassNotFoundException {
-		
-		String username ="user";
-		String Password ="pass";
-		
-		ResultSet resultSet = null;
-		try {
-			resultSet = Connection.getConnection().prepareStatement("select* from user").executeQuery();
-		} catch (SQLException e) {
-			// TODO Auto-generated catch block
-			e.printStackTrace();
-		}
-		
-		try {
-			if(resultSet.getString(1) == username && resultSet.getString(2)==Password) {
-				System.out.println("login succesfully");
-				
-			}else {
-				System.out.println("not succesfully");
-			}
-		} catch (SQLException e) {
-			// TODO Auto-generated catch block
-			e.printStackTrace();
-		}
-	}
+    public static void main(String[] args) {
 
+        String username = "admin";
+        String password = "admin123";
+
+        try {
+            java.sql.Connection con = Connection.getConnection();
+
+            String sql = "SELECT * FROM users WHERE username=? AND password=?";
+            PreparedStatement ps = con.prepareStatement(sql);
+
+            ps.setString(1, username);
+            ps.setString(2, password);
+
+            ResultSet rs = ps.executeQuery();
+
+            if (rs.next()) {
+                System.out.println("Authentication Successful");
+                System.out.println("Authorization Successful");
+                System.out.println("Welcome Admin");
+            } else {
+                System.out.println("Invalid Username or Password");
+            }
+
+            con.close();
+
+        } catch (Exception e) {
+            System.out.println(e);
+        }
+    }
 }
